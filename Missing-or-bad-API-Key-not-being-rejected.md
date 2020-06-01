@@ -1,4 +1,4 @@
-# Potential causes
+# Probable causes
 
 ## Envoy not intercepting
 
