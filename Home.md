@@ -1,8 +1,8 @@
-# Welcome
+# Frequently Asked Questions (FAQ)
 
-Welcome to the Apigee Adapter for Envoy Frequently Asked Questions (FAQ) Wiki!
+You're reached the FAQ for the Apigee Adapter for Envoy.
 
-I hope you're here because you're curious for more and not that you're having an issue, but regardless you'll hopefully find what you're looking for here.
+I hope you're here because you're just eager for more reading and not that you're having an issue, but regardless you'll hopefully find what you're looking for here.
 
 ## Envoy Quick Ref
 
