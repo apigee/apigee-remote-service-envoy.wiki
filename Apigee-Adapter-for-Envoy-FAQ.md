@@ -7,7 +7,8 @@ I hope you're here because you're curious for more and not that you're having an
 ## Envoy Quick Ref
 
 * [External Authorization](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/security/ext_authz_filter.html)
-* [gRPC Access Log Service](https://www.envoyproxy.io/docs/envoy/latest/api-v3/service/accesslog/v3/als.proto.html)
+* [JWT Authentication](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/security/jwt_authn_filter)
+* [Access Log Service](https://www.envoyproxy.io/docs/envoy/latest/api-v3/service/accesslog/v3/als.proto.html)
 * [Docs](https://www.envoyproxy.io/docs/envoy/latest/)
 * [General Docs](https://www.envoyproxy.io/docs/envoy/latest/)
 
