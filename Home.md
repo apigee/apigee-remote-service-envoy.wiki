@@ -4,6 +4,10 @@ You're reached the FAQ for the Apigee Adapter for Envoy.
 
 I hope you're here because you're just eager for more reading and not that you're having an issue, but regardless you'll hopefully find what you're looking for here.
 
+## Information and Debugging
+
+Check the sidebar on the right for the latest FAQs. --->
+
 ## Envoy Quick Ref
 
 * [External Authorization](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/security/ext_authz_filter.html)
