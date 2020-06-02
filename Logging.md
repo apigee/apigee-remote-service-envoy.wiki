@@ -1,19 +1,18 @@
-## Apigee Remote Service
+## apigee-remote-service-envoy
 
-The `apigee-remote-service-envoy` binary logging options: 
+Adjust logging level. Valid levels: debug, info, warn, error.
 ```
 -l, --log_level string   Logging level (default "info")
 ```
-Valid logging levels: debug, info, warn, error.
 
+Emit log output as JSON records.
 ```
 -j, --json_log           Log as JSON
 ```
-If flag is included, emits log output as JSON records.
 
 All logging is to stderr and should be properly managed by the user.
 
-## Envoy
+## envoy
 
 [Application Logging](https://www.envoyproxy.io/docs/envoy/latest/configuration/observability/application_logging)
 
