@@ -22,11 +22,7 @@ Remember, a path like `/` or `/**` will match any path. You may also use '*' or 
 
 #### Do you have a Developer App?
 
-The API Product must be bound to a Developer App to check it's keys.
-
-#### Are you using a correct Consumer Key?
-
-You must use a valid key from a Developer App connected to your API Product.
+The API Product must be bound to a Developer App to check its keys.
 
 ## Check your request
 
@@ -35,6 +31,10 @@ You must use a valid key from a Developer App connected to your API Product.
 Example:
 
     curl http://localhost/hello -H "x-api-key: wwTcvmHvQ7Dui2qwj43GlKJAOwmo"
+
+#### Are you using a good Consumer Key?
+
+Ensure the Credentials from the App you're using are approved for your API Product.
 
 ## Check the Remote Service logs
 
@@ -46,7 +46,7 @@ Use `-l debug` option on the command line.
 
 Check the logs for a line that looks something like this:
 
-    Resolve api: helloworld.default.svc.cluster.local, path: /hello, scopes: [scope1 scope2]
+    Resolve api: helloworld.default.svc.cluster.local, path: /hello, scopes: []
     Selected: [helloworld]
     Eliminated: [helloworld2 doesn't match path: /hello]
 
