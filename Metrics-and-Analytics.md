@@ -2,7 +2,7 @@
 
 A Prometheus metrics endpoint is available at `:5001/metrics`. 
 
-(Note: The port is configurable.)
+(The port is configurable.)
 
 ## Envoy
 
