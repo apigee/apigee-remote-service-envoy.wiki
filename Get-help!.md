@@ -34,6 +34,7 @@ We'll want to know things like:
   - What version are you running?
   - What Apigee environment (eg. hybrid, SaaS, OPDK)?
   - OS and version
+  - Envoy version
   - If you're using Kubernetes and/or Istio - what are their versions?
   - Is there anything unique about your deployment?
 - We'll need your configuration
