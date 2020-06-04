@@ -8,7 +8,7 @@ I hope you're here because you're just eager for more reading and not that you'r
 
 Check the sidebar on the right for the latest FAQs. --->
 
-Be sure to read the [Get-help]() page!
+And be sure to read the [Get help!](Get-help) page before filing any support issues!
 
 ## Envoy Quick Ref
 
