@@ -8,6 +8,8 @@ I hope you're here because you're just eager for more reading and not that you'r
 
 Check the sidebar on the right for the latest FAQs. --->
 
+Be sure to read the [Get-help]() page!
+
 ## Envoy Quick Ref
 
 * [External Authorization](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/security/ext_authz_filter.html)
