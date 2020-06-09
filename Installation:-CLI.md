@@ -95,5 +95,13 @@ directory if you have an entry for your management host machine.
 
 ## Using the Envoy Remote Service 
 
-See [Installation - Envoy Remote Service]() to put the Apigee Remote Service 
-to use with Envoy as an Apigee-managed API proxy.
+There are many ways to configure and use this software, but the following 
+examples should help you get started:
+
+### Istio Sidecar with Apigee Hybrid
+
+[Getting Started with Hybrid](docs/demo-hybrid.md)
+
+### Native Envoy with Apigee SaaS
+
+[Getting Started with SaaS](docs/demo-native.md)
