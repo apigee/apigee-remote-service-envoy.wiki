@@ -55,9 +55,8 @@ When it's prepared, just run:
 
 ## Configure your Apigee API Product(s)
 
-A sample script you can follow is provided 
-[here](https://github.com/apigee/apigee-remote-service-envoy/wiki/Installation:-API-Products). 
-Get your API Key following that process and return here for the next step.
+Get an API Key by following the 
+[Getting started with API Products]https://github.com/apigee/apigee-remote-service-envoy/wiki/Getting-started-with-API-Products) process and return here for the next step.
 
 ## Use your API Key for authorization
 
