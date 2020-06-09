@@ -100,8 +100,8 @@ examples should help you get started:
 
 ### Istio Sidecar with Apigee Hybrid
 
-[Getting Started with Hybrid](docs/demo-hybrid.md)
+[Getting Started with Hybrid](Getting-started-with-Hybrid)
 
 ### Native Envoy with Apigee SaaS
 
-[Getting Started with SaaS](docs/demo-native.md)
+[Getting Started with SaaS](Getting-started-with-SaaS)
