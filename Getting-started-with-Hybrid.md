@@ -2,7 +2,7 @@
 
 ## Prerequisite
 
-If you haven't already, [install the CLI](Installation:-CLI) and provision the proxy.
+If you haven't already, [install the CLI](https://github.com/apigee/apigee-remote-service-envoy/wiki/Installation:-CLI) and provision the proxy.
 
 ## Deploy a target in Istio
 
