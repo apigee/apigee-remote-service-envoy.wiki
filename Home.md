@@ -4,11 +4,9 @@ You're reached the FAQ for the Apigee Adapter for Envoy.
 
 I hope you're here because you're just eager for more reading and not that you're having an issue, but regardless you'll hopefully find what you're looking for here.
 
-## Information and Debugging
+## Troubleshooting
 
-Check the sidebar on the right for the latest FAQs. --->
-
-And be sure to read the [Get help](Get-help!) page before filing any support issues!
+We've got a [troubleshooting](https://docs.apigee.com/api-platform/envoy-adapter/troubleshooting) doc just for you.
 
 ## Envoy Quick Ref
 
