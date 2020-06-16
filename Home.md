@@ -1,8 +1,8 @@
-# Frequently Asked Questions (FAQ)
+# Documentation and Troubleshooting Quick Reference
 
-You're reached the FAQ for the Apigee Adapter for Envoy.
-
-I hope you're here because you're just eager for more reading and not that you're having an issue, but regardless you'll hopefully find what you're looking for here.
+I hope you're here because you're eager for more reading and not that you're having an issue, 
+but either way, I've gathered a bunch of links that will hopefully get you to where you need
+to be!
 
 ## Apigee Envoy Adapter Docs
 
