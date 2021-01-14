@@ -1,4 +1,4 @@
-In the Istio service mesh, when mTLS is enabled (set to `STRICT` in the relevant namespaces), the Envoy adapter cannot be deployed with an Istio sidecar. Otherwise sidecars managing the target workloads will not be able to communicate with the adapter.
+In the Istio service mesh, when mTLS is enabled (set to `STRICT` in the relevant namespaces), the Envoy adapter cannot be injected with an Istio sidecar. Otherwise sidecars managing the target workloads will not be able to communicate with the adapter.
 
 Below is some brief explanation.
 
